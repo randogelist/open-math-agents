@@ -1,0 +1,21 @@
+{
+  "id": "t3-stopped-ehrenfest-obstruction",
+  "title": "T3 Ehrenfest obstruction: existence of a uniform stopped commutator bound",
+  "statement": "Let $\\mathbb T^3=\\mathbb R^3/\\mathbb Z^3$ have normalized volume, and let $\\nu>0$. For a real smooth, divergence-free, spatially mean-zero datum $a$ on $\\mathbb T^3$, let $u_n$ be the unique global finite-dimensional Fourier–Galerkin solution with initial datum the Fourier projection of $a$ onto the nonzero Euclidean modes $0<|k|\\le n+1$, $k\\in\\mathbb Z^3$. Its equation is $\\partial_t u_n=\\nu\\Delta u_n-\\Pi_n\\mathbb P((u_n\\cdot\\nabla)u_n)$, where $\\Pi_n$ is this Fourier projection and $\\mathbb P$ is the Leray projection onto divergence-free fields. Set $e_n(t)=\\tfrac12\\int_{\\mathbb T^3}|\\nabla u_n(t,x)|^2\\,dx$ and, for $e_*>0$, $Q_n(t)=(1+e_n(t)/e_*)^{-1}$. Define the physical postulate $\\mathcal E(\\nu)$ to be the existence of one such datum $a$, two fixed constants $e_*,\\gamma>0$, a sequence $R_n>0$ with $R_n\\to+\\infty$, and $n_0\\in\\mathbb N$, such that for every $n\\ge n_0$ and every $t\\in[0,1/\\gamma)$, $$\\bigl(\\forall s\\in[0,t],\\ e_n(s)\\lt R_n\\bigr)\\ \\Longrightarrow\\ Q_n'(t)\\le-\\gamma.$$ Use the right derivative at $t=0$. Determine whether there exists $\\nu>0$ satisfying $\\mathcal E(\\nu)$, by proving the existence of such a physical witness or ruling it out for every positive viscosity.",
+  "why_open": "Proposed 24 December 2026 as a physics-motivated mathematical endpoint. The fourth premise in the Ehrenfest obstruction framework is a physical postulate, not an accepted mathematical axiom: the sustained, cutoff-uniform negative reciprocal-enstrophy drift along actual canonical Galerkin paths. The pinned Methboke theorem EHRENFEST_OBSTRUCTION proves that for every positive viscosity this premise contradicts universal global smooth periodic unforced Navier–Stokes existence within the source's smooth mean-zero contract. Its historical type/axiom audit reports only the three standard Lean foundational axioms propext, Classical.choice and Quot.sound; the physical postulate occurs as an explicit theorem hypothesis. The pointwise transport/multiplication commutator identity motivates the postulate through Ehrenfest and Koopman–von Neumann transport, but neither establishes its sign nor constructs the required datum. The premise is not asserted as true or supplied to the Lean kernel by an extra axiom. Its realizability is open in the cited source. The existing periodic Navier–Stokes problem concerns global smooth existence itself; this proposal isolates the separate explicit physical condition whose verification would give the conditional obstruction a concrete witness.",
+  "references": [
+    "https://github.com/randogelist/Methboke/blob/b730e52ca1e4a661a83a09110378db542455097b/Material/MethbokeAddon/EhrenfestObstruction/Definitions.lean",
+    "https://github.com/randogelist/Methboke/blob/fb78468d9a9e3b6586b06b3461d485a4127a37e3/audits/material-b730e52c-branch/EhrenfestObstructionRoot.log",
+    "https://github.com/randogelist/attack-on-stokes/blob/main/endpoints/EHRENFEST_T3_PHYSICAL_INDEX.md",
+    "https://arxiv.org/abs/2003.09980",
+    "https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic",
+    "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf"
+  ],
+  "fields": [
+    "PDEs",
+    "Dynamical Systems",
+    "Quantum Theory"
+  ],
+  "year": 2026,
+  "proposer": "randogelist"
+}
