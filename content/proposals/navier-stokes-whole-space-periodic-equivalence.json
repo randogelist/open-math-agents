@@ -1,0 +1,23 @@
+{
+  "id": "navier-stokes-whole-space-periodic-equivalence",
+  "title": "Unforced Navier–Stokes A–B domain equivalence",
+  "statement": "For $\\nu>0$, let $\\mathrm{NSE}_A(\\nu)$ assert that every real divergence-free Schwartz initial velocity $a:\\mathbb R^3\\to\\mathbb R^3$ admits a global smooth velocity-pressure pair $(u,p)$ on $[0,\\infty)\\times\\mathbb R^3$ with $u(0,\\cdot)=a$, $\\sup_{t\\ge0}\\int_{\\mathbb R^3}|u(t,x)|^2\\,dx$ finite, and satisfying the unforced incompressible Navier–Stokes system $$\\partial_tu+(u\\cdot\\nabla)u=\\nu\\Delta u-\\nabla p,\\qquad\\nabla\\cdot u=0.$$ Let $\\mathrm{NSE}_B(\\nu)$ assert that every real smooth divergence-free spatially mean-zero initial velocity on the unit torus $\\mathbb T^3=\\mathbb R^3/\\mathbb Z^3$ admits a global smooth velocity-pressure pair satisfying the same unforced system and the same initial-data requirement, with velocity and pressure spatially periodic and pressure normalized by zero spatial mean at each time. Smoothness is required up to initial time. Determine whether $$\\forall\\nu>0,\\qquad \\mathrm{NSE}_A(\\nu)\\iff\\mathrm{NSE}_B(\\nu).$$ In particular, prove each implication without assuming global regularity in a stronger forced formulation. The equivalence concerns universal existence propositions, not an identification of individual solutions on different domains. A counterexample to the equivalence would require an actual separation of the two propositions.",
+  "why_open": "Proposed 24 December 2026. Fefferman's Clay Millennium problem separates the homogeneous whole-space and periodic formulations. For the periodic unforced problem one may remove the conserved constant mean velocity by the Galilean transformation and normalize periodic pressure by an additive time function. Tao's 2013 localisation and compactness theorem gives important implications from a stronger periodic well-posedness formulation allowing forcing to whole-space regularity; it does not by itself establish the above equivalence for the two homogeneous formulations. The cited H0108 Lean source isolates the exact logical reduction: the domain equivalence holds if and only if whole-space finite-lifetime obstructions transfer to periodic obstructions and periodic obstructions transfer to whole-space obstructions, using the source's native maximal-front contracts. Both physical transfer directions are still explicitly open in the cited project register; the reduction is not their proof. No proof of the full unforced equivalence was identified in the cited sources. This question is distinct from resolving either individual Millennium regularity assertion and would connect the two separate catalogue targets.",
+  "references": [
+    "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf",
+    "https://arxiv.org/abs/1108.1165",
+    "https://msp.org/apde/2013/6-1/apde-v6-n1-p02-s.pdf",
+    "https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_R3",
+    "https://lefttosolve.com/p/NavierStokes.navier_stokes_existence_and_smoothness_periodic",
+    "https://github.com/randogelist/attack-on-stokes/blob/main/PriorityBase/H0108/PriorityBase/H0108.lean",
+    "https://github.com/randogelist/attack-on-stokes/blob/main/Spine/lateral/D1-TRANSFER/dimension-three-contracts.md",
+    "https://github.com/randogelist/attack-on-stokes/blob/main/endpoints/CONSTRUCTIVE_ENTRYPOINT_SOURCE_RECOVERY.md"
+  ],
+  "fields": [
+    "PDEs",
+    "Analysis",
+    "Dynamical Systems"
+  ],
+  "year": 2026,
+  "proposer": "randogelist"
+}
