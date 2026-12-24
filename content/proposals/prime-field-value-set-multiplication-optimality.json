@@ -1,0 +1,20 @@
+{
+  "id": "prime-field-value-set-multiplication-optimality",
+  "title": "Prime-field value-set multiplication optimality",
+  "statement": "Let $q$ range over all primes and $s$ over integers with $2\\le s\\le q$. A division-free shared-register straight-line program over $\\mathbb F_q$ starts with one input $X$ and can append any constant of $\\mathbb F_q$ or the sum, difference, or product of any two previously stored registers. All stored registers may be reused. Its output $F_P\\in\\mathbb F_q[X]$ is the newest register. Charge one unit for each product instruction and zero for constants, additions, and subtractions; denote the total by $m(P)$. Program correctness is evaluated on all $x\\in\\mathbb F_q$. Define $$m_q(s)=\\min\\{m(P): |\\{F_P(x):x\\in\\mathbb F_q\\}|=s\\}.$$ The minimum exists by polynomial interpolation. Determine the exact function $m_q(s)$ for all primes $q$ and all $2\\le s\\le q$, in particular characterize the pairs for which the universal lower bound $$m_q(s)\\ge\\min\\{t\\in\\mathbb N:(s-1)2^t\\ge q-1\\}$$ is attained. When $s-1\\mid q-1$, put $d=(q-1)/(s-1)$ and let $\\ell(d)$ be the minimum addition-chain length for $d$ (the length of a shortest sequence starting at 1 and ending at $d$ in which each later entry is a sum of two earlier entries). Then $m_q(s)\\le\\ell(d)$ using $F=X^d$. Determine the exact optimum even when these lower and upper bounds differ, allowing arbitrary shared-register programs rather than only monomials or exponentiation chains.",
+  "why_open": "Proposed 24 December 2026. Classical finite-field value-set theory, including work of Carlitz, Lewis, Mills and Straus and of Wan, Shiue and Chen, studies the relationship between polynomial degrees and image cardinalities. Cheng, Hill and Wan study the related problem of counting value sets for arithmetic straight-line programs. The cited Universal Prime Monster Lean development proves the all-prime inequality $(s-1)\\deg F\\ge q-1$ and the transfer $(s-1)2^{m(P)}\\ge q-1$, with no additional research hypotheses; its pinned native CI run has a successful root declaration and standard three-axiom audit. It also establishes sharp degree and expression multiplication-depth bounds in the divisor case, but does not establish exact shared-register multiplication-count optimality. The upper bound from addition chains does not show that arbitrary programs cannot do better. For instance, for $q=29,s=5$, $d=7$, the basic bounds are 3 and 4; closeness of these bounds alone is not an exact result. No general exact formula or characterization was located in the cited literature. This question concerns the remaining multiplication-count profile, not a resubmission of the known value-set bound or a claim about all primality-testing algorithms.",
+  "references": [
+    "https://github.com/randogelist/attack-on-stokes/blob/2a216a7d3421774919e03413363a73861efc2610/Irrationality-operator/UNIVERSAL_PRIME_MONSTER_THEOREM/NATIVE_PACKAGE/NativeCandidate_uncompiled.lean",
+    "https://github.com/randogelist/test/actions/runs/48172730363/job/147854791283",
+    "https://github.com/randogelist/attack-on-stokes/blob/2a216a7d3421774919e03413363a73861efc2610/Irrationality-operator/UNIVERSAL_PRIME_MONSTER_THEOREM/B-Tier.txt",
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1112/S0025579300002230",
+    "https://arxiv.org/abs/1111.1224"
+  ],
+  "fields": [
+    "Number Theory",
+    "Computational Complexity",
+    "Field Theory"
+  ],
+  "year": 2026,
+  "proposer": "randogelist"
+}
