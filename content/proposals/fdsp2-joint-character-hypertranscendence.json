@@ -1,0 +1,20 @@
+{
+  "id": "fdsp2-joint-character-hypertranscendence",
+  "title": "FDSP2 joint-character hypertranscendence",
+  "statement": "Let $A(z)=1+\\sum_{j\\ge0}z^{j+1}/(2^{3^{j+2}}+1)$, an entire function. For each primitive Dirichlet character $\\chi$ of positive conductor (including the character of conductor 1), define for $\\operatorname{Re}s>1$ and complex $t$ $$F_\\chi(s,t)=\\sum_{n\\ge1}\\chi(n)A(t/n^2)n^{-s}.$$ The character is extended by zero on nonunits, as usual. Work in the fraction field of the integral-domain ring of holomorphic germs on right half-planes, where two functions are identified if they agree on some common sufficiently far right half-plane. Let $K$ be the subfield generated over $\\mathbb C$ by the coordinate $s$ and all germs $L^{(d)}(s+u,\\psi)$ for primitive characters $\\psi$, complex shifts $u$, and integer orders $d\\ge0$. For a label $(\\chi,h,\\lambda,m,\\ell)$ consisting of a primitive character, complex shift $h$, positive real $\\lambda$, and nonnegative integer derivative orders $m,\\ell$, form the germ $$J_{\\chi,h,\\lambda,m,\\ell}(s)=\\left.\\partial_s^m\\partial_t^\\ell F_\\chi(s+h,t)\\right|_{t=\\lambda}.$$ Determine whether the full family of these germs, indexed simultaneously by all distinct labels including the character, is algebraically independent over $K$. Equivalently, for every finite set of distinct labels and every nonzero polynomial in their indeterminates over $K$, the resulting germ should be nonzero. The question concerns functional germs only, not specialization of $s$ to a numerical point.",
+  "why_open": "Proposed 24 December 2026. Classical functional-independence results for zeta and Dirichlet functions motivate this extension. The project FDSP2_HYPERTRANSCENDENCE_CHARACTER theorem at the pinned revision treats one fixed primitive character in the deformation, while the ordinary coefficient field already contains all primitive characters, shifts and derivatives. Its R4 native build completed successfully, although a separate transitive axiom audit and independent replay remain to be established. The project's README explicitly excludes simultaneous variation of the twisting character from the verified statement. The all-ones admissible code at base 2 supplies the concrete weight used here. The old fixed-character result is not being re-proposed as an unsolved theorem; the new question concerns mixed polynomial relations containing genuinely distinct characters in one family. No proof of this simultaneous-character extension was located in the cited sources.",
+  "references": [
+    "https://github.com/randogelist/attack-on-stokes/blob/c82cc4f472d349d7138a00ab31b6db3e0bbc44f4/Irrationality-operator/FDSP2_HYPERTRANSCENDENCE/main.lean",
+    "https://github.com/randogelist/attack-on-stokes/blob/main/Irrationality-operator/FDSP2_HYPERTRANSCENDENCE/README.md",
+    "https://github.com/randogelist/test/actions/runs/49548498469/job/152556220662",
+    "https://www.math.kobe-u.ac.jp/prob/nagoshi_1.pdf",
+    "https://www.impan.pl/shop/en/publication/transaction/download/product/91275"
+  ],
+  "fields": [
+    "Number Theory",
+    "Complex Analysis",
+    "Field Theory"
+  ],
+  "year": 2026,
+  "proposer": "randogelist"
+}
