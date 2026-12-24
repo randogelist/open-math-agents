@@ -1,0 +1,17 @@
+{
+  "id": "algebraic-critical-surface-random-cluster",
+  "title": "Algebraic critical surface of the random-cluster model",
+  "statement": "For each integer $d\\ge 2$ and real $q\\ge 1$, let $\\phi^w_{d,p,q}$ denote the wired infinite-volume Fortuin–Kasteleyn random-cluster measure on the nearest-neighbour lattice $\\mathbb Z^d$, for $p\\in[0,1]$. It is the limit of wired box measures with configuration weights proportional to $p^{|A|}(1-p)^{|E|-|A|}q^{k_w(A)}$, where $A$ is the set of open edges, $E$ is the finite box edge set, and $k_w(A)$ counts connected components after identifying all boundary vertices. Write $0\\leftrightarrow\\infty$ for the event that the open cluster of the origin is infinite, and define $p_c(d,q)=\\inf\\{p\\in[0,1]:\\phi^w_{d,p,q}(0\\leftrightarrow\\infty)>0\\}$. Determine whether, for every integer $d\\ge 2$, there exists a nonzero polynomial $P_d\\in\\mathbb Z[X,Y]$ such that, for every real $q\\ge 1$, $P_d(q,p_c(d,q))=0$ and $P_d(q,Y)\\not\\equiv 0$ as a polynomial in $Y$.",
+  "why_open": "Proposed 24 December 2026. Beffara and Duminil-Copin settled the square-lattice case: $P_2(X,Y)=Y^2-X(1-Y)^2$. The cubic bond slice $(d,q)=(3,1)$ is the independently defined bond-percolation critical probability listed in the physics catalogue, where rigorous numerical enclosures remain a separate task. A native Lean construction for that slice establishes convergence of finite-volume algebraic roots to the physical threshold; the general ordered convergence receiver remains conditional on its concrete wired-FK backend. Convergence of algebraic roots alone gives no algebraicity of the limit. No general polynomial relation was found in the cited literature; this question asks for a proof or counterexample, not another limit representation.",
+  "references": [
+    "https://arxiv.org/abs/1006.5073",
+    "https://lefttosolve.com/physics/p/cubic-lattice-bond-percolation-threshold",
+    "https://github.com/randogelist/attack-on-stokes/blob/d89fcaadc341b1fe39aeacaed5eef0ee974f9ce6/Ising-matching/PCD-source/PC_DQ_GENERALIZATION_PUBLIC_ENDPOINT_B-TIER.txt"
+  ],
+  "fields": [
+    "Probability",
+    "General Algebra"
+  ],
+  "year": 2026,
+  "proposer": "randogelist"
+}
